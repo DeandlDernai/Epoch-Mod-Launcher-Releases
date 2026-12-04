@@ -1,6 +1,6 @@
 {
-  "sequence": 108,
-  "createdAt": "2026-12-03T15:30:28.7442468+00:00",
+  "sequence": 109,
+  "createdAt": "2026-12-04T15:30:31.6681394+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -77,9 +77,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-48-2303",
+      "id": "steam-120-239-199-38-2303",
       "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.48",
+      "host": "120.239.199.38",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -138,6 +138,22 @@
       "host": "142.132.210.90",
       "gamePort": 2322,
       "queryPort": 2323,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-142-54-183-235-2101",
+      "name": "CarpeDiemZ Epoch|PVE|Chernarus|Missions",
+      "host": "142.54.183.235",
+      "gamePort": 2100,
+      "queryPort": 2101,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-142-54-183-235-2201",
+      "name": "CarpeDiemZ Taviana|PVE|Traders|Missions",
+      "host": "142.54.183.235",
+      "gamePort": 2200,
+      "queryPort": 2201,
       "requiredMods": []
     },
     {
@@ -230,7 +246,7 @@
     },
     {
       "id": "steam-153-52-77-243-2303",
-      "name": "----------------ARMA2ACADEMY.RU[Second Server test]------------",
+      "name": "-------------ARMA2ACADEMY.RU[Second Server test]------------",
       "host": "153.52.77.243",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -242,14 +258,6 @@
       "host": "155.4.94.62",
       "gamePort": 7102,
       "queryPort": 7103,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-157-180-54-113-2303",
-      "name": "Miksuu\u0027s Warfare | CTI | TvT | PvE | discord.me/warfare",
-      "host": "157.180.54.113",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -565,22 +573,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-188-254-110-55-2303",
-      "name": "sidd",
-      "host": "188.254.110.55",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-188-40-64-51-2103",
-      "name": "(HAS)TEST",
-      "host": "188.40.64.51",
-      "gamePort": 2102,
-      "queryPort": 2103,
-      "requiredMods": []
-    },
-    {
       "id": "steam-188-40-64-51-2303",
       "name": "(HAS)Hard As Steel|Wiped 06-11-26|PVE|Napf|Overpoch|Militarized",
       "host": "188.40.64.51",
@@ -688,6 +680,14 @@
       "id": "steam-195-93-181-30-2303",
       "name": "CWM Epoch Napf (1.0.5.1/131129)",
       "host": "195.93.181.30",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-2-243-209-156-2303",
+      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "2.243.209.156",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1229,19 +1229,19 @@
       "requiredMods": []
     },
     {
-      "id": "steam-78-48-149-55-2303",
-      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "78.48.149.55",
-      "gamePort": 2302,
-      "queryPort": 2303,
+      "id": "steam-79-248-151-21-2321",
+      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
+      "host": "79.248.151.21",
+      "gamePort": 2320,
+      "queryPort": 2321,
       "requiredMods": []
     },
     {
-      "id": "steam-79-248-151-249-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.248.151.249",
-      "gamePort": 2320,
-      "queryPort": 2321,
+      "id": "steam-80-144-126-196-2316",
+      "name": "XPaukus Origins Mod Server - Taviana [REGULAR|3DP:ON|PVE|PVP]",
+      "host": "80.144.126.196",
+      "gamePort": 2315,
+      "queryPort": 2316,
       "requiredMods": []
     },
     {
@@ -1325,19 +1325,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-83-239-111-98-2303",
-      "name": "RU Hardcore DayZ Epoch PVE",
-      "host": "83.239.111.98",
+      "id": "steam-83-167-115-59-2303",
+      "name": "[RU] Mikser Warfare | CTI | TvT | PvE | discord.ru/warfare",
+      "host": "83.167.115.59",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-84-145-34-135-2316",
-      "name": "Origins - Privat (v1.7.1\u002B1785miniClient/Build 103718) [REGULAR|",
-      "host": "84.145.34.135",
-      "gamePort": 2315,
-      "queryPort": 2316,
       "requiredMods": []
     },
     {
@@ -1346,6 +1338,14 @@
       "host": "85.190.161.104",
       "gamePort": 10300,
       "queryPort": 10301,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-85-190-162-225-12201",
+      "name": "GER neuer Server 2026",
+      "host": "85.190.162.225",
+      "gamePort": 12200,
+      "queryPort": 12201,
       "requiredMods": []
     },
     {
@@ -1370,14 +1370,6 @@
       "host": "89.201.7.209",
       "gamePort": 2326,
       "queryPort": 2327,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-89-34-97-6-2306",
-      "name": "CHA SERVER",
-      "host": "89.34.97.6",
-      "gamePort": 2305,
-      "queryPort": 2306,
       "requiredMods": []
     },
     {
@@ -1429,22 +1421,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-94-1-228-162-2403",
-      "name": "Cyborg Takistan Life (Arma 2 OA)",
-      "host": "94.1.228.162",
-      "gamePort": 2402,
-      "queryPort": 2403,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-94-19-79-99-2303",
-      "name": "Military_PVE 78RUS GameServer",
-      "host": "94.19.79.99",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-94-250-209-112-2303",
       "name": "Was spielen wir?",
       "host": "94.250.209.112",
@@ -1485,83 +1461,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-112-2303",
-      "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.112",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-142-54-183-235-2101",
-      "name": "CarpeDiemZ Epoch|PVE|Chernarus|Missions",
-      "host": "142.54.183.235",
-      "gamePort": 2100,
-      "queryPort": 2101,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-142-54-183-235-2201",
-      "name": "CarpeDiemZ Taviana|PVE|Traders|Missions",
-      "host": "142.54.183.235",
-      "gamePort": 2200,
-      "queryPort": 2201,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-192-95-33-8-3147",
-      "name": "Official Origins Mod #LFS RGS Australia [PvE](1.8.3/125548) Hos",
-      "host": "192.95.33.8",
-      "gamePort": 3146,
-      "queryPort": 3147,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-2-243-157-220-2303",
-      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "2.243.157.220",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-37-187-144-40-5257",
       "name": "Official Origins Mod #LFS ArcX Gaming(1.8.3/125548) Hosted @ La",
       "host": "37.187.144.40",
       "gamePort": 5256,
       "queryPort": 5257,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-79-205-58-56-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.58.56",
-      "gamePort": 2320,
-      "queryPort": 2321,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-82-31-64-22-2303",
-      "name": "Nowheresville",
-      "host": "82.31.64.22",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-83-167-115-59-2303",
-      "name": "[RU] Mikser Warfare | CTI | TvT | PvE | discord.ru/warfare",
-      "host": "83.167.115.59",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-91-219-83-14-2303",
-      "name": "TakistanLife",
-      "host": "91.219.83.14",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
