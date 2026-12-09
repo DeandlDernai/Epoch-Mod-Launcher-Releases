@@ -1,6 +1,6 @@
 {
-  "sequence": 113,
-  "createdAt": "2026-12-08T15:30:19.2325517+00:00",
+  "sequence": 114,
+  "createdAt": "2026-12-09T15:30:26.3468689+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -30,7 +30,7 @@
     },
     {
       "id": "steam-104-246-99-167-2303",
-      "name": "PatientZero Local Test RSI-TESTNODE-03",
+      "name": "PatientZero Official Mod TEST #1 - Join at: pzmod.com |NEW|HC|P",
       "host": "104.246.99.167",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -48,6 +48,14 @@
       "id": "steam-108-28-99-183-2303",
       "name": "THAC0 DayZ Epoch Napf PVE HARDCORE | DZAI | JSRS | WALKING DEAD",
       "host": "108.28.99.183",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-109-152-170-215-2303",
+      "name": "My Namalsk DayZ Server",
+      "host": "109.152.170.215",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -77,9 +85,17 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-52-2303",
+      "id": "steam-120-239-199-86-2303",
       "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.52",
+      "host": "120.239.199.86",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-121-98-200-225-2303",
+      "name": "Oceanic Classic Overpoch Chernarus | Coins | WAI | Missions | A",
+      "host": "121.98.200.225",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -157,6 +173,54 @@
       "requiredMods": []
     },
     {
+      "id": "steam-144-217-0-248-2303",
+      "name": "[Dawn Patrol] Chernarus|BEST EPOCH|BASE RANSOMS|STARTER KIT|CUS",
+      "host": "144.217.0.248",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-217-0-248-3303",
+      "name": "[Dawn Patrol] Napf|BEST EPOCH|BASE RANSOMS|STARTER KIT|CUSTOM S",
+      "host": "144.217.0.248",
+      "gamePort": 3302,
+      "queryPort": 3303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-217-0-248-4303",
+      "name": "[Dawn Patrol] Namalsk|BEST EPOCH|BASE RANSOMS|STARTER KIT|CUSTO",
+      "host": "144.217.0.248",
+      "gamePort": 4302,
+      "queryPort": 4303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-217-0-248-5303",
+      "name": "[Dawn Patrol] Taviana|BEST EPOCH|BASE RANSOMS|STARTER BASE KIT|",
+      "host": "144.217.0.248",
+      "gamePort": 5302,
+      "queryPort": 5303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-217-0-248-6303",
+      "name": "[Dawn Patrol] PVE Sauerland|BEST EPOCH|STARTER BASE KIT|CUSTOM",
+      "host": "144.217.0.248",
+      "gamePort": 6302,
+      "queryPort": 6303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-217-0-248-10303",
+      "name": "Dawn Patrol TEST Server",
+      "host": "144.217.0.248",
+      "gamePort": 10302,
+      "queryPort": 10303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-144-76-105-109-2353",
       "name": "[TacNet] Tactical-Network.de - Vanilla",
       "host": "144.76.105.109",
@@ -224,14 +288,6 @@
       "id": "steam-159-195-46-9-2303",
       "name": "[GER] | in memory of TRC | by Madmax | DayZ Epoch (1.0.7.1/1446",
       "host": "159.195.46.9",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-159-196-81-147-2303",
-      "name": "[AU]|SFPNBN|DayZ Epoch Chernarus [DZAI, WAI, Infinistar] (1.0.7",
-      "host": "159.196.81.147",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -405,27 +461,19 @@
       "requiredMods": []
     },
     {
-      "id": "steam-178-211-184-227-3203",
-      "name": "RU66|ElectroClub Epoch 1.0.7.1|PvP",
-      "host": "178.211.184.227",
-      "gamePort": 3202,
-      "queryPort": 3203,
+      "id": "steam-178-66-51-42-2303",
+      "name": "[Nemezis 2.2]WIPED 26.12|EPOCH|ALL CUSTOM|RUS/ENG|HIGH FPS|",
+      "host": "178.66.51.42",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
-      "id": "steam-178-211-184-227-3213",
-      "name": "RU66 | Sauerland Epoch 1.0.7.1 | PVE | ONLY HERO PLAYERS",
-      "host": "178.211.184.227",
-      "gamePort": 3212,
-      "queryPort": 3213,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-178-211-184-227-3233",
-      "name": "RU66|ElectroClub Epoch 1.0.7.1|PvE",
-      "host": "178.211.184.227",
-      "gamePort": 3232,
-      "queryPort": 3233,
+      "id": "steam-180-150-80-123-2303",
+      "name": "[AU]|SFPNBN|DayZ Epoch Chernarus [DZAI, WAI, Infinistar] (1.0.7",
+      "host": "180.150.80.123",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -626,6 +674,14 @@
       "host": "194.50.234.108",
       "gamePort": 2302,
       "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-194-50-234-76-2306",
+      "name": "Arma 2: Dayz Epoch - Powered by GTXGaming.co.uk",
+      "host": "194.50.234.76",
+      "gamePort": 2305,
+      "queryPort": 2306,
       "requiredMods": []
     },
     {
@@ -917,6 +973,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-37-61-121-105-2303",
+      "name": "Taviana Server (1.0.7.1/144629)",
+      "host": "37.61.121.105",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-45-138-48-55-2315",
       "name": "[GER][PVE]Unsere Zockerbude Chernarus Epoch",
       "host": "45.138.48.55",
@@ -1157,9 +1221,17 @@
       "requiredMods": []
     },
     {
-      "id": "steam-79-205-58-231-2321",
+      "id": "steam-77-177-176-46-2303",
+      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "77.177.176.46",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-248-144-126-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.58.231",
+      "host": "79.248.144.126",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1178,14 +1250,6 @@
       "host": "80.144.126.196",
       "gamePort": 2315,
       "queryPort": 2316,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-80-171-171-223-2303",
-      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "80.171.171.223",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1261,14 +1325,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-83-167-115-59-2303",
-      "name": "[RU] Mikser Warfare | CTI | TvT | PvE | discord.ru/warfare",
-      "host": "83.167.115.59",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-85-190-161-104-10301",
       "name": "nitrado.net gameserver",
       "host": "85.190.161.104",
@@ -1290,14 +1346,6 @@
       "host": "85.190.163.20",
       "gamePort": 12000,
       "queryPort": 12001,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-87-189-16-156-2326",
-      "name": "Epoch Origins 1.8.3 - Lokaler Test",
-      "host": "87.189.16.156",
-      "gamePort": 2325,
-      "queryPort": 2326,
       "requiredMods": []
     },
     {
@@ -1442,110 +1490,6 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-120-239-199-43-2303",
-      "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.43",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-217-0-248-2303",
-      "name": "[Dawn Patrol] Chernarus|BEST EPOCH|BASE RANSOMS|STARTER KIT|CUS",
-      "host": "144.217.0.248",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-217-0-248-3303",
-      "name": "[Dawn Patrol] Napf|BEST EPOCH|BASE RANSOMS|STARTER KIT|CUSTOM S",
-      "host": "144.217.0.248",
-      "gamePort": 3302,
-      "queryPort": 3303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-217-0-248-4303",
-      "name": "[Dawn Patrol] Namalsk|BEST EPOCH|BASE RANSOMS|STARTER KIT|CUSTO",
-      "host": "144.217.0.248",
-      "gamePort": 4302,
-      "queryPort": 4303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-217-0-248-5303",
-      "name": "[Dawn Patrol] Taviana|BEST EPOCH|BASE RANSOMS|STARTER BASE KIT|",
-      "host": "144.217.0.248",
-      "gamePort": 5302,
-      "queryPort": 5303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-217-0-248-6303",
-      "name": "[Dawn Patrol] PVE Sauerland|BEST EPOCH|STARTER BASE KIT|CUSTOM",
-      "host": "144.217.0.248",
-      "gamePort": 6302,
-      "queryPort": 6303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-217-0-248-10303",
-      "name": "Dawn Patrol TEST Server",
-      "host": "144.217.0.248",
-      "gamePort": 10302,
-      "queryPort": 10303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-178-66-51-42-2303",
-      "name": "[Nemezis 2.2]WIPED 26.12|EPOCH|ALL CUSTOM|RUS/ENG|HIGH FPS|",
-      "host": "178.66.51.42",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-181-233-46-11-2303",
-      "name": "FREE TAKISTAN FACEBOOK",
-      "host": "181.233.46.11",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-185-216-144-105-2303",
-      "name": "Arma 2: Dayz Epoch - Powered by GamingDeluxe.co.uk",
-      "host": "185.216.144.105",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-37-187-144-40-2936",
-      "name": "Official Origins Mod #LFS [FR-PVE] Malou of the dead(1.8.3/1255",
-      "host": "37.187.144.40",
-      "gamePort": 2935,
-      "queryPort": 2936,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-79-248-158-225-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.248.158.225",
-      "gamePort": 2320,
-      "queryPort": 2321,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-93-131-228-33-2303",
-      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "93.131.228.33",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
