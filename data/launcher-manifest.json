@@ -1,6 +1,6 @@
 {
-  "sequence": 115,
-  "createdAt": "2026-12-10T15:30:26.9765164+00:00",
+  "sequence": 116,
+  "createdAt": "2026-12-11T15:30:25.5136798+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -77,24 +77,16 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-119-2303",
+      "id": "steam-120-239-199-9-2303",
       "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.119",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-121-98-200-225-2303",
-      "name": "Oceanic Classic Overpoch Chernarus | Coins | WAI | Missions | A",
-      "host": "121.98.200.225",
+      "host": "120.239.199.9",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
     },
     {
       "id": "steam-136-61-36-225-2303",
-      "name": "DGB|Custom Missions|Lots of Mods|Start Kit|XP|200K",
+      "name": "DGB|Mili|Lots of Mods|Start Kit|XP|200K",
       "host": "136.61.36.225",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -437,6 +429,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-178-136-107-42-2303",
+      "name": "DayZ Mod 1337_Chernarus Server (1.9.0/144629)",
+      "host": "178.136.107.42",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-178-140-196-253-2303",
       "name": "[PVE] Antysoft EVO RED like TehnikPC NO CHERNO! RQed: A2 \u0026 A2OA",
       "host": "178.140.196.253",
@@ -472,14 +472,6 @@
       "id": "steam-178-66-51-42-2303",
       "name": "[Nemezis 2.2]WIPED 26.12|EPOCH|ALL CUSTOM|RUS/ENG|HIGH FPS|",
       "host": "178.66.51.42",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-180-150-80-123-2303",
-      "name": "[AU]|SFPNBN|DayZ Epoch Chernarus [DZAI, WAI, Infinistar] (1.0.7",
-      "host": "180.150.80.123",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -669,6 +661,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-193-34-69-7-2304",
+      "name": "iNvU | Low-Mil |PVP| Advanced AI | Adaptive Missions | Bunkers",
+      "host": "193.34.69.7",
+      "gamePort": 2303,
+      "queryPort": 2304,
+      "requiredMods": []
+    },
+    {
       "id": "steam-194-50-234-108-2303",
       "name": "Arma 2: Dayz Epoch - Powered by GTXGaming.co.uk",
       "host": "194.50.234.108",
@@ -776,6 +776,14 @@
       "id": "steam-23-160-192-72-2303",
       "name": "Bad Grapes Gang | Overpoch Taviana",
       "host": "23.160.192.72",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-31-10-92-247-2303",
+      "name": "DayZ Epoch Taviana Server (1.0.7.1/144629)",
+      "host": "31.10.92.247",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1213,9 +1221,25 @@
       "requiredMods": []
     },
     {
-      "id": "steam-79-238-44-201-2321",
+      "id": "steam-78-48-159-148-2303",
+      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "78.48.159.148",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-213-169-215-2303",
+      "name": "Over9000 Taviana",
+      "host": "79.213.169.215",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-238-42-23-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.238.44.201",
+      "host": "79.238.42.23",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1234,14 +1258,6 @@
       "host": "80.144.126.196",
       "gamePort": 2315,
       "queryPort": 2316,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-80-171-26-87-2303",
-      "name": "Das DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "80.171.26.87",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1357,14 +1373,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-86-135-121-97-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "86.135.121.97",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-89-201-7-209-2303",
       "name": "dSmile LV 2 [1.9.0|REGULAR|VANILLA|LATVIJA [GMT-2] - hosted by",
       "host": "89.201.7.209",
@@ -1437,6 +1445,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-91-51-185-85-2403",
+      "name": "Taviana Solo (lokal)",
+      "host": "91.51.185.85",
+      "gamePort": 2402,
+      "queryPort": 2403,
+      "requiredMods": []
+    },
+    {
       "id": "steam-91-98-228-231-2301",
       "name": "DayZ Classic - Redis Vanilla",
       "host": "91.98.228.231",
@@ -1472,14 +1488,6 @@
       "id": "steam-95-165-128-187-2303",
       "name": "*[RU]-Positive-PvE-evolution",
       "host": "95.165.128.187",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-95-173-207-164-2303",
-      "name": "STALKER",
-      "host": "95.173.207.164",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
