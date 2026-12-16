@@ -1,6 +1,6 @@
 {
-  "sequence": 120,
-  "createdAt": "2026-12-15T15:30:28.9138139+00:00",
+  "sequence": 121,
+  "createdAt": "2026-12-16T15:30:29.2996393+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -101,11 +101,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-139-205-50-95-2303",
-      "name": "DayZ Epoch Taviana Server (1.0.7.1/144629)",
+      "id": "steam-139-205-50-95-2313",
+      "name": "DayZ Origins 1.8.3 Standalone (Pure/144629)",
       "host": "139.205.50.95",
-      "gamePort": 2302,
-      "queryPort": 2303,
+      "gamePort": 2312,
+      "queryPort": 2313,
       "requiredMods": []
     },
     {
@@ -261,14 +261,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-155-4-94-62-7103",
-      "name": "DAY7",
-      "host": "155.4.94.62",
-      "gamePort": 7102,
-      "queryPort": 7103,
-      "requiredMods": []
-    },
-    {
       "id": "steam-157-180-54-113-2303",
       "name": "Miksuu\u0027s Warfare | CTI | TvT | PvE | discord.me/warfare",
       "host": "157.180.54.113",
@@ -325,6 +317,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-164-92-222-54-2303",
+      "name": "zot26rus",
+      "host": "164.92.222.54",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-167-114-209-180-2303",
       "name": "[JCN] Chernarus V3|Heavily Custom Overpoch|FPS\u002B|infiSTAR",
       "host": "167.114.209.180",
@@ -373,11 +373,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-170-64-110-40-2403",
-      "name": "wfprobe",
+      "id": "steam-170-64-110-40-2303",
+      "name": "Austins I44 Warfare Server | Invasion 1944 \u002B CBA",
       "host": "170.64.110.40",
-      "gamePort": 2402,
-      "queryPort": 2403,
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -958,7 +958,7 @@
     },
     {
       "id": "steam-45-45-238-226-2303",
-      "name": "Dayz Epoch 1.07 Temu-Origins Taviana (full-map)- Powered by GTX",
+      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
       "host": "45.45.238.226",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -976,6 +976,14 @@
       "id": "steam-49-12-120-97-2303",
       "name": "Pridit\u0027s Domination Takistan | dsc.gg/pridit",
       "host": "49.12.120.97",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-5-147-104-73-2303",
+      "name": "Ulis Server",
+      "host": "5.147.104.73",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1213,9 +1221,17 @@
       "requiredMods": []
     },
     {
-      "id": "steam-79-205-61-139-2321",
+      "id": "steam-77-33-36-52-2303",
+      "name": "Scoredoom.com DayZ Private Server #1 -",
+      "host": "77.33.36.52",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-238-38-219-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.61.139",
+      "host": "79.238.38.219",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1234,14 +1250,6 @@
       "host": "80.144.126.196",
       "gamePort": 2315,
       "queryPort": 2316,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-80-4-202-15-2303",
-      "name": "Elite Warriors Evo Red Chernarus",
-      "host": "80.4.202.15",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1290,14 +1298,6 @@
       "host": "82.202.197.47",
       "gamePort": 7777,
       "queryPort": 7778,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-82-31-64-22-2303",
-      "name": "Nowheresville",
-      "host": "82.31.64.22",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1370,6 +1370,14 @@
       "host": "85.190.163.20",
       "gamePort": 12000,
       "queryPort": 12001,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-86-135-121-97-2303",
+      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "86.135.121.97",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1477,14 +1485,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-95-90-209-139-2413",
-      "name": "Epoch GUI Lab 1.0.7.1 - Chernarus",
-      "host": "95.90.209.139",
-      "gamePort": 2412,
-      "queryPort": 2413,
-      "requiredMods": []
-    },
-    {
       "id": "steam-99-192-2-135-2303",
       "name": "[CAN-East] TangoServers: Good ol\u0027 DayZ (1.9)",
       "host": "99.192.2.135",
@@ -1498,62 +1498,6 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-142-132-192-57-2303",
-      "name": "CATALAN ARMY",
-      "host": "142.132.192.57",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-207-53-201-99-2313",
-      "name": "[JFG]Epoch/Origins|TANKS|AlienRifle|COIN|TELEPORTER|MODDED(1.0.",
-      "host": "207.53.201.99",
-      "gamePort": 2312,
-      "queryPort": 2313,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-62-183-16-119-2303",
-      "name": "DESKTOP-VUEVALP",
-      "host": "62.183.16.119",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-79-238-38-81-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.238.38.81",
-      "gamePort": 2320,
-      "queryPort": 2321,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-135-121-97-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "86.135.121.97",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-91-219-83-14-2303",
-      "name": "[UA-51] Takistan Life",
-      "host": "91.219.83.14",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-94-19-79-99-2303",
-      "name": "Military_PVE 78RUS GameServer",
-      "host": "94.19.79.99",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
