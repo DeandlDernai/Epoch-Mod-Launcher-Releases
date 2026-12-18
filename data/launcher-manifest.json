@@ -1,6 +1,6 @@
 {
-  "sequence": 122,
-  "createdAt": "2026-12-17T15:30:24.0086361+00:00",
+  "sequence": 123,
+  "createdAt": "2026-12-18T15:30:27.1507285+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -61,6 +61,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-109-228-138-88-2303",
+      "name": "[EU]DayZ Epoch Takistan (1.0.7.1/144629)\u0022",
+      "host": "109.228.138.88",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-109-248-247-90-2303",
       "name": "Arma 2 WALKING DEAD Zombie \u002B silent hill",
       "host": "109.248.247.90",
@@ -69,27 +77,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-116-2303",
+      "id": "steam-120-239-199-98-2303",
       "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.116",
+      "host": "120.239.199.98",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-120-239-199-116-2313",
-      "name": "[CN] PC-Lily",
-      "host": "120.239.199.116",
-      "gamePort": 2312,
-      "queryPort": 2313,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-120-239-199-116-2323",
-      "name": "[CN] ARMA2server",
-      "host": "120.239.199.116",
-      "gamePort": 2322,
-      "queryPort": 2323,
       "requiredMods": []
     },
     {
@@ -405,14 +397,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-176-108-55-241-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "176.108.55.241",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-176-197-182-249-2303",
       "name": "[RU] DARK CITY: Epoch |NAPF|PvE\u002BPvP|Auction|Interior|Bank",
       "host": "176.197.182.249",
@@ -645,25 +629,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-193-34-69-7-2304",
-      "name": "iNvU | Low-Mil |PVP| Advanced AI | Adaptive Missions | Bunkers",
-      "host": "193.34.69.7",
-      "gamePort": 2303,
-      "queryPort": 2304,
-      "requiredMods": []
-    },
-    {
       "id": "steam-194-50-234-108-2303",
       "name": "Arma 2: Dayz Epoch - Powered by GTXGaming.co.uk",
       "host": "194.50.234.108",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-195-93-181-30-2303",
-      "name": "CWM Epoch Napf (1.0.5.1/131129)",
-      "host": "195.93.181.30",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -989,25 +957,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-45-45-238-226-2303",
-      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
-      "host": "45.45.238.226",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-45-93-200-132-2303",
       "name": "Origins Classic | WIPE 10.10.26 | PVP | discord.gg/rzyt4tQjAR |",
       "host": "45.93.200.132",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-46-151-225-48-2303",
-      "name": "DayZ Epoch Chernarus TEST 1.0.7.1 | Bank, Garage, Spawn select",
-      "host": "46.151.225.48",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1253,9 +1205,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-79-248-150-141-2321",
+      "id": "steam-79-205-53-96-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.248.150.141",
+      "host": "79.205.53.96",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1274,6 +1226,14 @@
       "host": "80.144.126.196",
       "gamePort": 2315,
       "queryPort": 2316,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-80-4-202-15-2303",
+      "name": "Elite Warriors Evo Red Chernarus",
+      "host": "80.4.202.15",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1546,54 +1506,6 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-109-228-138-88-2303",
-      "name": "[EU]DayZ Epoch Takistan (1.0.7.1/144629)\u0022",
-      "host": "109.228.138.88",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-139-205-50-95-2313",
-      "name": "DayZ Origins 1.8.3 Standalone (Pure/144629)",
-      "host": "139.205.50.95",
-      "gamePort": 2312,
-      "queryPort": 2313,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-164-92-222-54-2303",
-      "name": "zot26rus",
-      "host": "164.92.222.54",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-5-147-104-73-2303",
-      "name": "Ulis Server",
-      "host": "5.147.104.73",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-77-33-36-52-2303",
-      "name": "Scoredoom.com DayZ Private Server #1 -",
-      "host": "77.33.36.52",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-79-238-38-219-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.238.38.219",
-      "gamePort": 2320,
-      "queryPort": 2321,
       "requiredMods": []
     },
     {
