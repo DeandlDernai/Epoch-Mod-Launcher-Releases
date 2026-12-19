@@ -1,6 +1,6 @@
 {
-  "sequence": 123,
-  "createdAt": "2026-12-18T15:30:27.1507285+00:00",
+  "sequence": 124,
+  "createdAt": "2026-12-19T15:30:28.9088338+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -30,7 +30,7 @@
     },
     {
       "id": "steam-104-246-99-167-2303",
-      "name": "A2 PatientZero Test RSI-TESTNODE-01 Slot:01",
+      "name": "PatientZero Official Mod TEST #1 - Join at: pzmod.com |NEW|HC|P",
       "host": "104.246.99.167",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -77,9 +77,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-98-2303",
+      "id": "steam-120-239-199-92-2303",
       "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.98",
+      "host": "120.239.199.92",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -373,25 +373,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-170-64-110-40-2303",
-      "name": "Austins Oripoch Server | Epoch 1.0.7.1 \u002B Origins 1.8.3 (Taviana",
-      "host": "170.64.110.40",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-173-208-152-218-2303",
       "name": "-CDO Overpoch WIPED 6/30 1830hrs-|Semi Mil|Custom Map|VG|COINS|",
       "host": "173.208.152.218",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-174-44-102-193-2303",
-      "name": "HomoWarfare",
-      "host": "174.44.102.193",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -408,6 +392,14 @@
       "id": "steam-178-140-196-253-2303",
       "name": "[PVE] Antysoft EVO RED like TehnikPC NO CHERNO! RQed: A2 \u0026 A2OA",
       "host": "178.140.196.253",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-178-202-206-143-2303",
+      "name": "Kampfkekse Overpoch",
+      "host": "178.202.206.143",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -504,6 +496,14 @@
       "id": "steam-188-157-5-120-2303",
       "name": "DayZ Revolution Hungary PVE 2025",
       "host": "188.157.5.120",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-188-168-204-128-2303",
+      "name": "VortepDEC",
+      "host": "188.168.204.128",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -629,6 +629,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-193-34-69-7-2304",
+      "name": "iNvU | Low-Mil |PVP| Advanced AI | Adaptive Missions | Bunkers",
+      "host": "193.34.69.7",
+      "gamePort": 2303,
+      "queryPort": 2304,
+      "requiredMods": []
+    },
+    {
       "id": "steam-194-50-234-108-2303",
       "name": "Arma 2: Dayz Epoch - Powered by GTXGaming.co.uk",
       "host": "194.50.234.108",
@@ -741,14 +749,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-31-77-212-61-2703",
-      "name": "dgoclassictest",
-      "host": "31.77.212.61",
-      "gamePort": 2702,
-      "queryPort": 2703,
-      "requiredMods": []
-    },
-    {
       "id": "steam-37-120-164-54-2801",
       "name": "Brooks Namalsk [PVE] extended A2 \u002B A1",
       "host": "37.120.164.54",
@@ -818,14 +818,6 @@
       "host": "37.187.144.40",
       "gamePort": 5045,
       "queryPort": 5046,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-37-187-144-40-5679",
-      "name": "Official Origins Mod #LFS FR Only | Last Community PVE | Admin",
-      "host": "37.187.144.40",
-      "gamePort": 5678,
-      "queryPort": 5679,
       "requiredMods": []
     },
     {
@@ -1205,9 +1197,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-79-205-53-96-2321",
+      "id": "steam-79-248-159-109-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.53.96",
+      "host": "79.248.159.109",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1226,14 +1218,6 @@
       "host": "80.144.126.196",
       "gamePort": 2315,
       "queryPort": 2316,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-80-4-202-15-2303",
-      "name": "Elite Warriors Evo Red Chernarus",
-      "host": "80.4.202.15",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1301,9 +1285,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-82-67-171-109-2303",
-      "name": "[FR]THE OLDMEN BACK CHERNARUS (1.0.7.1/144629)",
-      "host": "82.67.171.109",
+      "id": "steam-83-114-189-140-2303",
+      "name": "Polgara\u0027s Cherno Server (1.0.7.1/144629)",
+      "host": "83.114.189.140",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1373,9 +1357,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-86-21-94-36-2303",
-      "name": "[OHG]DayZ Epoch Chernarus",
-      "host": "86.21.94.36",
+      "id": "steam-87-52-110-117-2303",
+      "name": "Nordic Evolution PVE 0.4.77 - LAN",
+      "host": "87.52.110.117",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1464,6 +1448,14 @@
       "id": "steam-94-176-101-104-2303",
       "name": "DayZ Epoch Chernarus",
       "host": "94.176.101.104",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-94-19-79-99-2303",
+      "name": "Military_PVE 78RUS GameServer",
+      "host": "94.19.79.99",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
