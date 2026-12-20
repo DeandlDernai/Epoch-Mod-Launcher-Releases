@@ -1,6 +1,6 @@
 {
-  "sequence": 124,
-  "createdAt": "2026-12-19T15:30:28.9088338+00:00",
+  "sequence": 125,
+  "createdAt": "2026-12-20T15:30:30.58309+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -30,7 +30,7 @@
     },
     {
       "id": "steam-104-246-99-167-2303",
-      "name": "PatientZero Official Mod TEST #1 - Join at: pzmod.com |NEW|HC|P",
+      "name": "A2 PatientZero Test RSI-TESTNODE-01 Slot:01",
       "host": "104.246.99.167",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -77,9 +77,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-92-2303",
+      "id": "steam-120-239-199-55-2303",
       "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
-      "host": "120.239.199.92",
+      "host": "120.239.199.55",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -162,6 +162,14 @@
       "host": "142.54.183.235",
       "gamePort": 2200,
       "queryPort": 2201,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-143-20-142-206-2303",
+      "name": "DayZ SPIRIT Chernarus (1.0.7.1 \u002B Overwatch 0.2.5)",
+      "host": "143.20.142.206",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -381,6 +389,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-174-44-102-193-2303",
+      "name": "HomoWarfare",
+      "host": "174.44.102.193",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-176-197-182-249-2303",
       "name": "[RU] DARK CITY: Epoch |NAPF|PvE\u002BPvP|Auction|Interior|Bank",
       "host": "176.197.182.249",
@@ -392,14 +408,6 @@
       "id": "steam-178-140-196-253-2303",
       "name": "[PVE] Antysoft EVO RED like TehnikPC NO CHERNO! RQed: A2 \u0026 A2OA",
       "host": "178.140.196.253",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-178-202-206-143-2303",
-      "name": "Kampfkekse Overpoch",
-      "host": "178.202.206.143",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -450,14 +458,6 @@
       "host": "185.190.197.30",
       "gamePort": 2312,
       "queryPort": 2313,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-185-216-144-105-2303",
-      "name": "Epoch Namalsk",
-      "host": "185.216.144.105",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -578,6 +578,14 @@
       "host": "188.77.43.88",
       "gamePort": 2432,
       "queryPort": 2433,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-191-101-30-156-2306",
+      "name": "-ISG- Reds Lab",
+      "host": "191.101.30.156",
+      "gamePort": 2305,
+      "queryPort": 2306,
       "requiredMods": []
     },
     {
@@ -736,6 +744,14 @@
       "id": "steam-23-160-192-72-2303",
       "name": "Bad Grapes Gang | Overpoch Taviana",
       "host": "23.160.192.72",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-24-166-229-147-2303",
+      "name": "EatMe",
+      "host": "24.166.229.147",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -949,6 +965,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-45-45-238-226-2303",
+      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
+      "host": "45.45.238.226",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-45-93-200-132-2303",
       "name": "Origins Classic | WIPE 10.10.26 | PVP | discord.gg/rzyt4tQjAR |",
       "host": "45.93.200.132",
@@ -986,22 +1010,6 @@
       "host": "5.83.165.56",
       "gamePort": 31000,
       "queryPort": 31001,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-5-9-19-60-2303",
-      "name": "[PENNY] EU\u0026GER *Oldschool-DayZ* KotH\u0026Convoy PVP",
-      "host": "5.9.19.60",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-5-9-19-60-2313",
-      "name": "[GERMAN PENNY] Test Server",
-      "host": "5.9.19.60",
-      "gamePort": 2312,
-      "queryPort": 2313,
       "requiredMods": []
     },
     {
@@ -1197,9 +1205,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-79-248-159-109-2321",
+      "id": "steam-79-248-157-22-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.248.159.109",
+      "host": "79.248.157.22",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1325,14 +1333,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-84-197-11-158-2323",
-      "name": "Holmelap | Capraia met 7 bots",
-      "host": "84.197.11.158",
-      "gamePort": 2322,
-      "queryPort": 2323,
-      "requiredMods": []
-    },
-    {
       "id": "steam-85-190-161-104-10301",
       "name": "nitrado.net gameserver",
       "host": "85.190.161.104",
@@ -1346,22 +1346,6 @@
       "host": "85.190.163.20",
       "gamePort": 12000,
       "queryPort": 12001,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-135-121-97-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "86.135.121.97",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-87-52-110-117-2303",
-      "name": "Nordic Evolution PVE 0.4.77 - LAN",
-      "host": "87.52.110.117",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1437,11 +1421,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-91-98-228-231-2301",
-      "name": "DayZ Classic - Redis Vanilla",
-      "host": "91.98.228.231",
+      "id": "steam-93-207-42-125-2303",
+      "name": "DayZ Epoch Chernarus Winter Server (1.0.7/144629)",
+      "host": "93.207.42.125",
       "gamePort": 2302,
-      "queryPort": 2301,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1464,6 +1448,14 @@
       "id": "steam-94-250-209-112-2303",
       "name": "Was spielen wir?",
       "host": "94.250.209.112",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-95-104-189-217-2303",
+      "name": "Live-Fire",
+      "host": "95.104.189.217",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1498,6 +1490,86 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-120-239-199-92-2303",
+      "name": "PC-Lily Epoch Server PVE/StarterKit/StarterCash/Patrol/Missions",
+      "host": "120.239.199.92",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-178-202-206-143-2303",
+      "name": "Kampfkekse Overpoch",
+      "host": "178.202.206.143",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-185-216-144-105-2303",
+      "name": "Epoch Namalsk",
+      "host": "185.216.144.105",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-5-9-19-60-2303",
+      "name": "[PENNY] EU\u0026GER *Oldschool-DayZ* KotH\u0026Convoy PVP",
+      "host": "5.9.19.60",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-5-9-19-60-2313",
+      "name": "[GERMAN PENNY] Test Server",
+      "host": "5.9.19.60",
+      "gamePort": 2312,
+      "queryPort": 2313,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-248-159-109-2321",
+      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
+      "host": "79.248.159.109",
+      "gamePort": 2320,
+      "queryPort": 2321,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-84-197-11-158-2323",
+      "name": "Holmelap | Capraia met 7 bots",
+      "host": "84.197.11.158",
+      "gamePort": 2322,
+      "queryPort": 2323,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-86-135-121-97-2303",
+      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "86.135.121.97",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-87-52-110-117-2303",
+      "name": "Nordic Evolution PVE 0.4.77 - LAN",
+      "host": "87.52.110.117",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-91-98-228-231-2301",
+      "name": "DayZ Classic - Redis Vanilla",
+      "host": "91.98.228.231",
+      "gamePort": 2302,
+      "queryPort": 2301,
       "requiredMods": []
     },
     {
