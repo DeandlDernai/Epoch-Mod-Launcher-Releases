@@ -1,6 +1,6 @@
 {
-  "sequence": 130,
-  "createdAt": "2026-12-25T15:30:32.7939931+00:00",
+  "sequence": 131,
+  "createdAt": "2026-12-26T15:30:58.6940141+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -26,22 +26,6 @@
       "host": "103.193.80.72",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-104-246-99-167-2303",
-      "name": "A2 PatientZero Test RSI-TESTNODE-01 Slot:01",
-      "host": "104.246.99.167",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-104-246-99-167-2323",
-      "name": "PatientZero Test Server #3",
-      "host": "104.246.99.167",
-      "gamePort": 2322,
-      "queryPort": 2323,
       "requiredMods": []
     },
     {
@@ -78,7 +62,7 @@
     },
     {
       "id": "steam-111-170-36-41-2323",
-      "name": "XXOO Fallout S8 (Chernarus)",
+      "name": "XXOO Fallout S8 (Lingor)",
       "host": "111.170.36.41",
       "gamePort": 2322,
       "queryPort": 2323,
@@ -453,14 +437,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-174-44-102-193-2303",
-      "name": "HomoWarfare",
-      "host": "174.44.102.193",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-176-108-55-241-2303",
       "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
       "host": "176.108.55.241",
@@ -566,7 +542,7 @@
     },
     {
       "id": "steam-188-127-218-102-2303",
-      "name": "Rockabilly House - Duala Conflict 1.64 TEST",
+      "name": "Rockabilly House - Duala Conflict v1.13 Alpha",
       "host": "188.127.218.102",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -608,6 +584,14 @@
       "id": "steam-188-240-63-126-2303",
       "name": "Nugnutel NSR DayZ Server",
       "host": "188.240.63.126",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-188-36-117-21-2303",
+      "name": "Kacsa Server",
+      "host": "188.36.117.21",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -682,6 +666,14 @@
       "host": "192.95.33.8",
       "gamePort": 2513,
       "queryPort": 2514,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-192-95-33-8-2725",
+      "name": "Official Origins Mod #LFS kingmaker(1.8.3/125548) Hosted @ LagF",
+      "host": "192.95.33.8",
+      "gamePort": 2724,
+      "queryPort": 2725,
       "requiredMods": []
     },
     {
@@ -781,6 +773,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-209-198-153-116-2303",
+      "name": "DayZ Epoch Napf DZMS",
+      "host": "209.198.153.116",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-213-239-197-29-2403",
       "name": "Resthirn auf Napf | PVE | GER | Missions",
       "host": "213.239.197.29",
@@ -832,6 +832,14 @@
       "id": "steam-23-160-192-72-2303",
       "name": "Bad Grapes Gang | Overpoch Taviana",
       "host": "23.160.192.72",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-31-171-231-94-2303",
+      "name": "Chernarus Revival | autumn | serenflowdigital.com",
+      "host": "31.171.231.94",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1061,6 +1069,22 @@
       "requiredMods": []
     },
     {
+      "id": "steam-46-107-82-146-2303",
+      "name": "Csernarusszia",
+      "host": "46.107.82.146",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-46-188-60-65-2303",
+      "name": "SORO 0.7.3 TEST | SORO_BE_073.Chernarus",
+      "host": "46.188.60.65",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-46-224-165-226-2301",
       "name": "DayZ Classic - Redis Vanilla",
       "host": "46.224.165.226",
@@ -1277,17 +1301,17 @@
       "requiredMods": []
     },
     {
-      "id": "steam-77-12-153-54-2303",
+      "id": "steam-78-51-10-74-2303",
       "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
-      "host": "77.12.153.54",
+      "host": "78.51.10.74",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
     },
     {
-      "id": "steam-79-248-159-61-2321",
+      "id": "steam-79-238-45-29-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.248.159.61",
+      "host": "79.238.45.29",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1296,6 +1320,14 @@
       "id": "steam-80-144-126-196-2303",
       "name": "XPaukus Origins Mod Server - Taviana [REGULAR|3DP:ON|PVE|PVP]",
       "host": "80.144.126.196",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-80-4-202-15-2303",
+      "name": "Elite Warriors Evo Red Chernarus",
+      "host": "80.4.202.15",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1365,14 +1397,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-83-114-189-140-2303",
-      "name": "Polgara\u0027s Cherno Server (1.0.7.1/144629)",
-      "host": "83.114.189.140",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-83-167-115-59-2303",
       "name": "[RU] Mikser Warfare | CTI | TvT | PvE | discord.ru/warfare",
       "host": "83.167.115.59",
@@ -1405,11 +1429,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-85-146-188-157-2303",
-      "name": "OverpochNextGen",
-      "host": "85.146.188.157",
-      "gamePort": 2302,
-      "queryPort": 2303,
+      "id": "steam-84-87-201-218-33311",
+      "name": "probe",
+      "host": "84.87.201.218",
+      "gamePort": 33310,
+      "queryPort": 33311,
       "requiredMods": []
     },
     {
@@ -1517,14 +1541,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-94-19-79-99-2303",
-      "name": "Military_PVE 78RUS GameServer",
-      "host": "94.19.79.99",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-94-250-209-112-2303",
       "name": "Was spielen wir?",
       "host": "94.250.209.112",
@@ -1557,6 +1573,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-95-91-177-16-2303",
+      "name": "Omegahost Enterprises - DayZ Origins 1.7.8.5",
+      "host": "95.91.177.16",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-99-192-2-135-2303",
       "name": "[CAN-East] TangoServers: Good ol\u0027 DayZ (1.9)",
       "host": "99.192.2.135",
@@ -1578,14 +1602,6 @@
       "host": "37.187.144.40",
       "gamePort": 5256,
       "queryPort": 5257,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-54-39-99-140-2303",
-      "name": "PatientZero Official Mod TEST #1 - Join at: pzmod.com |NEW|HC|P",
-      "host": "54.39.99.140",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     }
   ],
