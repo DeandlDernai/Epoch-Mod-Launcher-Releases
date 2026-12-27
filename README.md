@@ -25,7 +25,7 @@ Every release lists the SHA-256 checksum of its executable. Verify it before
 running the file:
 
 ```powershell
-(Get-FileHash -Algorithm SHA256 .\Community-Mod-Launcher-v1.0.0.exe).Hash
+(Get-FileHash -Algorithm SHA256 .\Community-Mod-Launcher-v1.2.1.exe).Hash
 ```
 
 Only download builds from this repository. Executable files copied to other
@@ -41,8 +41,9 @@ data/launcher-manifest.json.sig
 ```
 
 The manifest holds the server list, the mod catalogue with its external
-download pages, the metadata of the Windows 11 BattlEye fix, the latest
-released launcher version and the project links.
+download pages, the download source and checksum of mods the launcher may
+install, the metadata of the Windows 11 BattlEye fix, the latest released
+launcher version and the project links.
 
 `launcher-manifest.json.sig` is a detached Ed25519 signature for the exact
 bytes of the JSON file. It allows the launcher to reject modified or forged
@@ -70,6 +71,10 @@ following can be verified:
 When redistribution rights are unclear, the launcher may provide a possible
 external project page or download source instead. Users may also need to
 contact the operator of the server they want to join.
+
+DayZ Epoch is currently the only mod the launcher can download and install
+itself, with permission from the rights holder. The file comes from an external
+source and is not hosted in this repository.
 
 This approach protects mod authors, users and the project from unapproved or
 modified packages. External links are informational references only. We do not
@@ -103,10 +108,16 @@ holder.
 - The launcher never contains the Steam Web API key or signing private key.
 - Published data is signed and verified before it is trusted. The signature is
   checked against the raw bytes before the file is parsed.
-- **The launcher does not download mods.** It checks whether the mods a server
-  requires are present locally and unmodified, and points to external sources.
-- The Windows 11 BattlEye fix is not downloaded either. Users fetch the file
-  themselves; the launcher only verifies it against the checksum from the
+- **The launcher only downloads mods whose rights holder has allowed it.**
+  Currently this is DayZ Epoch only. The download starts when you click the
+  install button, either in the warning shown before joining a server or, since
+  version 1.2.1, in the Mod downloads window. The file is verified against the
+  SHA-256 checksum from the signed manifest before it is installed. 7-Zip must
+  be installed.
+- For all other mods, the launcher only checks whether they are present locally
+  and unmodified, and points to external sources.
+- The Windows 11 BattlEye fix is not downloaded by the launcher. Users fetch the
+  file themselves; the launcher only verifies it against the checksum from the
   signed manifest before installing it.
 - Server-reported mod names are only hints and never authorize anything.
 - External links are opened only on an explicit user action, always after a
