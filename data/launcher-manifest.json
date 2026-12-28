@@ -1,6 +1,6 @@
 {
-  "sequence": 132,
-  "createdAt": "2026-12-27T15:31:17.803238+00:00",
+  "sequence": 133,
+  "createdAt": "2026-12-28T15:30:24.460673+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -77,17 +77,9 @@
       "requiredMods": []
     },
     {
-      "id": "steam-111-170-36-41-2323",
-      "name": "XXOO Fallout S8 (Chernarus)",
-      "host": "111.170.36.41",
-      "gamePort": 2322,
-      "queryPort": 2323,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-120-239-199-46-2313",
+      "id": "steam-120-239-199-60-2313",
       "name": "DayZ Epoch \u002B Origins 1.8.3 | Taviana (Full Map)",
-      "host": "120.239.199.46",
+      "host": "120.239.199.60",
       "gamePort": 2312,
       "queryPort": 2313,
       "requiredMods": []
@@ -120,6 +112,14 @@
       "id": "steam-140-143-144-4-2303",
       "name": "[CN] Q.D.S.DayZ Epoch PVE QQqun:978712117 Chernarus Winter",
       "host": "140.143.144.4",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-142-132-192-57-2303",
+      "name": "CATALAN ARMY",
+      "host": "142.132.192.57",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -197,6 +197,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-144-217-0-248-5303",
+      "name": "[Dawn Patrol] Taviana|BEST EPOCH|BASE RANSOMS|STARTER BASE KIT|",
+      "host": "144.217.0.248",
+      "gamePort": 5302,
+      "queryPort": 5303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-144-217-0-248-6303",
       "name": "[Dawn Patrol] PVE Sauerland|BEST EPOCH|STARTER BASE KIT|CUSTOM",
       "host": "144.217.0.248",
@@ -210,6 +218,14 @@
       "host": "144.217.0.248",
       "gamePort": 10302,
       "queryPort": 10303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-31-90-8-2303",
+      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "144.31.90.8",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -445,19 +461,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-176-108-55-241-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "176.108.55.241",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-176-159-152-185-24983",
-      "name": "Origins local test",
+      "id": "steam-176-159-152-185-24987",
+      "name": "DayZ Origins 1.8.3 Local [Taviana 3.0]",
       "host": "176.159.152.185",
-      "gamePort": 24982,
-      "queryPort": 24983,
+      "gamePort": 24986,
+      "queryPort": 24987,
       "requiredMods": []
     },
     {
@@ -560,6 +568,14 @@
       "id": "steam-188-157-5-120-2303",
       "name": "DayZ Revolution Hungary PVE 2025",
       "host": "188.157.5.120",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-188-168-204-128-2303",
+      "name": "Test",
+      "host": "188.168.204.128",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1029,6 +1045,22 @@
       "requiredMods": []
     },
     {
+      "id": "steam-37-61-124-6-2303",
+      "name": "28DayZ",
+      "host": "37.61.124.6",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-43-203-157-124-2423",
+      "name": "FOS8 S8 Local Test (Chernarus)",
+      "host": "43.203.157.124",
+      "gamePort": 2422,
+      "queryPort": 2423,
+      "requiredMods": []
+    },
+    {
       "id": "steam-45-138-48-55-2315",
       "name": "[GER][PVE]Unsere Zockerbude Chernarus Epoch",
       "host": "45.138.48.55",
@@ -1053,14 +1085,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-45-45-238-226-2303",
-      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
-      "host": "45.45.238.226",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-45-93-200-132-2303",
       "name": "Origins Classic | WIPE 10.10.26 | PVP | discord.gg/rzyt4tQjAR |",
       "host": "45.93.200.132",
@@ -1080,14 +1104,6 @@
       "id": "steam-49-12-120-97-2303",
       "name": "Pridit\u0027s Domination Takistan | dsc.gg/pridit",
       "host": "49.12.120.97",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-5-147-104-73-2303",
-      "name": "Ulis Server",
-      "host": "5.147.104.73",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1133,14 +1149,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-50-7-158-234-2423",
-      "name": "FOS8 S8 Local Test (Chernarus)",
-      "host": "50.7.158.234",
-      "gamePort": 2422,
-      "queryPort": 2423,
-      "requiredMods": []
-    },
-    {
       "id": "steam-51-195-140-241-2303",
       "name": "Kays Epoch Powered by GamingDeluxe.co.uk",
       "host": "51.195.140.241",
@@ -1154,6 +1162,14 @@
       "host": "51.195.231.204",
       "gamePort": 2302,
       "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-51-222-105-75-3803",
+      "name": "---------------------------HELLS HERE--------------------------",
+      "host": "51.222.105.75",
+      "gamePort": 3802,
+      "queryPort": 3803,
       "requiredMods": []
     },
     {
@@ -1301,25 +1317,25 @@
       "requiredMods": []
     },
     {
-      "id": "steam-77-12-48-173-2303",
-      "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
-      "host": "77.12.48.173",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-77-120-47-15-2303",
-      "name": "DayZ Epoch 1.0.7.1 \u002B Origins 1.8.3 | Taviana 3.0",
+      "name": "SkyZ Oripoch| Taviana 3.0",
       "host": "77.120.47.15",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
     },
     {
-      "id": "steam-79-205-56-164-2321",
+      "id": "steam-78-51-213-38-2303",
+      "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
+      "host": "78.51.213.38",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-248-147-128-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.56.164",
+      "host": "79.248.147.128",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1413,6 +1429,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-82-67-171-109-2303",
+      "name": "[FR]THE OLDMEN BACK CHERNARUS (1.0.7.1/144629)",
+      "host": "82.67.171.109",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-83-167-115-59-2303",
       "name": "[RU] Mikser Warfare | CTI | TvT | PvE | discord.ru/warfare",
       "host": "83.167.115.59",
@@ -1466,22 +1490,6 @@
       "host": "86.142.119.140",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-158-246-74-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "86.158.246.74",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-158-246-74-2403",
-      "name": "Overpoch QA Chernarus (1.0.7.1/144629)",
-      "host": "86.158.246.74",
-      "gamePort": 2402,
-      "queryPort": 2403,
       "requiredMods": []
     },
     {
@@ -1618,6 +1626,94 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-111-170-36-41-2323",
+      "name": "XXOO Fallout S8 (Chernarus)",
+      "host": "111.170.36.41",
+      "gamePort": 2322,
+      "queryPort": 2323,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-120-239-199-46-2313",
+      "name": "DayZ Epoch \u002B Origins 1.8.3 | Taviana (Full Map)",
+      "host": "120.239.199.46",
+      "gamePort": 2312,
+      "queryPort": 2313,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-176-108-55-241-2303",
+      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "176.108.55.241",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-176-159-152-185-24983",
+      "name": "Origins local test",
+      "host": "176.159.152.185",
+      "gamePort": 24982,
+      "queryPort": 24983,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-45-45-238-226-2303",
+      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
+      "host": "45.45.238.226",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-5-147-104-73-2303",
+      "name": "Ulis Server",
+      "host": "5.147.104.73",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-50-7-158-234-2423",
+      "name": "FOS8 S8 Local Test (Chernarus)",
+      "host": "50.7.158.234",
+      "gamePort": 2422,
+      "queryPort": 2423,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-77-12-48-173-2303",
+      "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
+      "host": "77.12.48.173",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-79-205-56-164-2321",
+      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
+      "host": "79.205.56.164",
+      "gamePort": 2320,
+      "queryPort": 2321,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-86-158-246-74-2303",
+      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "86.158.246.74",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-86-158-246-74-2403",
+      "name": "Overpoch QA Chernarus (1.0.7.1/144629)",
+      "host": "86.158.246.74",
+      "gamePort": 2402,
+      "queryPort": 2403,
       "requiredMods": []
     },
     {
