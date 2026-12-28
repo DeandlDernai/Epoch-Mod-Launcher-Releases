@@ -1,7 +1,7 @@
 {
-  "sequence": 134,
-  "createdAt": "2026-12-28T15:30:58.0924421+00:00",
-  "latestVersion": "1.2.0",
+  "sequence": 135,
+  "createdAt": "2026-12-28T22:50:55.8882875+00:00",
+  "latestVersion": "1.2.1",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
     "discord": "https://discord.gg/kjGXC7X93S"
@@ -77,9 +77,17 @@
       "requiredMods": []
     },
     {
-      "id": "steam-120-239-199-60-2313",
+      "id": "steam-111-170-36-41-2323",
+      "name": "XXOO Fallout S8 (Chernarus)",
+      "host": "111.170.36.41",
+      "gamePort": 2322,
+      "queryPort": 2323,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-120-239-199-55-2313",
       "name": "DayZ Epoch \u002B Origins 1.8.3 | Taviana (Full Map)",
-      "host": "120.239.199.60",
+      "host": "120.239.199.55",
       "gamePort": 2312,
       "queryPort": 2313,
       "requiredMods": []
@@ -218,6 +226,14 @@
       "host": "144.217.0.248",
       "gamePort": 10302,
       "queryPort": 10303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-31-130-39-2303",
+      "name": "DayZ Epoch Napf (1.0.7.1/144629)",
+      "host": "144.31.130.39",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -453,14 +469,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-176-159-152-185-24987",
-      "name": "DayZ Origins 1.8.3 Local [Taviana 3.0]",
-      "host": "176.159.152.185",
-      "gamePort": 24986,
-      "queryPort": 24987,
-      "requiredMods": []
-    },
-    {
       "id": "steam-176-197-182-249-2303",
       "name": "[RU] DARK CITY: Epoch |NAPF|PvE\u002BPvP|Auction|Interior|Bank",
       "host": "176.197.182.249",
@@ -506,6 +514,14 @@
       "host": "178.66.51.42",
       "gamePort": 2302,
       "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-178-66-51-42-2603",
+      "name": "[Nemezis]|Closed TEST server|",
+      "host": "178.66.51.42",
+      "gamePort": 2602,
+      "queryPort": 2603,
       "requiredMods": []
     },
     {
@@ -566,7 +582,7 @@
     },
     {
       "id": "steam-188-168-204-128-2303",
-      "name": "Test",
+      "name": "VortepDEC",
       "host": "188.168.204.128",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -933,6 +949,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-37-187-144-40-5257",
+      "name": "Official Origins Mod #LFS ArcX Gaming(1.8.3/125548) Hosted @ La",
+      "host": "37.187.144.40",
+      "gamePort": 5256,
+      "queryPort": 5257,
+      "requiredMods": []
+    },
+    {
       "id": "steam-37-187-144-40-5890",
       "name": "Official Origins Mod #LFS Zombie Comedy Club PVP/PVE(1.8.3/1255",
       "host": "37.187.144.40",
@@ -1037,19 +1061,11 @@
       "requiredMods": []
     },
     {
-      "id": "steam-37-61-124-6-2303",
+      "id": "steam-37-61-117-86-2303",
       "name": "28DayZ",
-      "host": "37.61.124.6",
+      "host": "37.61.117.86",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-43-203-157-124-2423",
-      "name": "FOS8 S8 Local Test (Chernarus)",
-      "host": "43.203.157.124",
-      "gamePort": 2422,
-      "queryPort": 2423,
       "requiredMods": []
     },
     {
@@ -1074,6 +1090,14 @@
       "host": "45.248.145.14",
       "gamePort": 2402,
       "queryPort": 2403,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-45-45-238-226-2303",
+      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
+      "host": "45.45.238.226",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1317,6 +1341,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-77-22-220-43-2303",
+      "name": "Epoch Testserver",
+      "host": "77.22.220.43",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-78-51-213-38-2303",
       "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
       "host": "78.51.213.38",
@@ -1354,6 +1386,14 @@
       "host": "80.4.202.15",
       "gamePort": 2302,
       "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-81-164-103-155-2316",
+      "name": "DESKTOP-HUJ6EQ2",
+      "host": "81.164.103.155",
+      "gamePort": 2315,
+      "queryPort": 2316,
       "requiredMods": []
     },
     {
@@ -1557,14 +1597,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-91-219-83-14-2303",
-      "name": "[UA-51] Takistan Life",
-      "host": "91.219.83.14",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-94-176-101-104-2303",
       "name": "DayZ Epoch Chernarus",
       "host": "94.176.101.104",
@@ -1621,107 +1653,51 @@
       "requiredMods": []
     },
     {
-      "id": "steam-144-31-90-8-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "144.31.90.8",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-111-170-36-41-2323",
-      "name": "XXOO Fallout S8 (Chernarus)",
-      "host": "111.170.36.41",
-      "gamePort": 2322,
-      "queryPort": 2323,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-120-239-199-46-2313",
+      "id": "steam-120-239-199-60-2313",
       "name": "DayZ Epoch \u002B Origins 1.8.3 | Taviana (Full Map)",
-      "host": "120.239.199.46",
+      "host": "120.239.199.60",
       "gamePort": 2312,
       "queryPort": 2313,
       "requiredMods": []
     },
     {
-      "id": "steam-176-108-55-241-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "176.108.55.241",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-176-159-152-185-24983",
-      "name": "Origins local test",
+      "id": "steam-176-159-152-185-24987",
+      "name": "DayZ Origins 1.8.3 Local [Taviana 3.0]",
       "host": "176.159.152.185",
-      "gamePort": 24982,
-      "queryPort": 24983,
+      "gamePort": 24986,
+      "queryPort": 24987,
       "requiredMods": []
     },
     {
-      "id": "steam-45-45-238-226-2303",
-      "name": "Dayz Epoch 1.07 Frankenwinter custom map Origins-style loot- Po",
-      "host": "45.45.238.226",
+      "id": "steam-37-61-124-6-2303",
+      "name": "28DayZ",
+      "host": "37.61.124.6",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
     },
     {
-      "id": "steam-5-147-104-73-2303",
-      "name": "Ulis Server",
-      "host": "5.147.104.73",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-50-7-158-234-2423",
+      "id": "steam-43-203-157-124-2423",
       "name": "FOS8 S8 Local Test (Chernarus)",
-      "host": "50.7.158.234",
+      "host": "43.203.157.124",
       "gamePort": 2422,
       "queryPort": 2423,
       "requiredMods": []
     },
     {
-      "id": "steam-77-12-48-173-2303",
-      "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
-      "host": "77.12.48.173",
+      "id": "steam-91-219-83-14-2303",
+      "name": "[UA-51] Takistan Life",
+      "host": "91.219.83.14",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
     },
     {
-      "id": "steam-79-205-56-164-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.56.164",
-      "gamePort": 2320,
-      "queryPort": 2321,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-158-246-74-2303",
+      "id": "steam-144-31-90-8-2303",
       "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "86.158.246.74",
+      "host": "144.31.90.8",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-158-246-74-2403",
-      "name": "Overpoch QA Chernarus (1.0.7.1/144629)",
-      "host": "86.158.246.74",
-      "gamePort": 2402,
-      "queryPort": 2403,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-37-187-144-40-5257",
-      "name": "Official Origins Mod #LFS ArcX Gaming(1.8.3/125548) Hosted @ La",
-      "host": "37.187.144.40",
-      "gamePort": 5256,
-      "queryPort": 5257,
       "requiredMods": []
     }
   ],
