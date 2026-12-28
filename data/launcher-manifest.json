@@ -1,6 +1,6 @@
 {
-  "sequence": 133,
-  "createdAt": "2026-12-28T15:30:24.460673+00:00",
+  "sequence": 134,
+  "createdAt": "2026-12-28T15:30:58.0924421+00:00",
   "latestVersion": "1.2.0",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -218,14 +218,6 @@
       "host": "144.217.0.248",
       "gamePort": 10302,
       "queryPort": 10303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-144-31-90-8-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "144.31.90.8",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1626,6 +1618,14 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-144-31-90-8-2303",
+      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
+      "host": "144.31.90.8",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
