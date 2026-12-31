@@ -1,6 +1,6 @@
 {
-  "sequence": 137,
-  "createdAt": "2026-12-30T15:30:43.3338461+00:00",
+  "sequence": 138,
+  "createdAt": "2026-12-31T15:30:36.4106977+00:00",
   "latestVersion": "1.2.1",
   "links": {
     "github": "https://github.com/DeandlDernai/Epoch-Mod-Launcher-Releases/releases",
@@ -82,6 +82,14 @@
       "host": "111.170.36.41",
       "gamePort": 2322,
       "queryPort": 2323,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-120-239-199-7-2303",
+      "name": "Origins 1.8.3 Independent Rebuild - Private COOP",
+      "host": "120.239.199.7",
+      "gamePort": 2302,
+      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -509,6 +517,14 @@
       "requiredMods": []
     },
     {
+      "id": "steam-180-150-80-123-2303",
+      "name": "[AU]|SFPNBN|DayZ Epoch Chernarus [DZAI, WAI, Infinistar] (1.0.7",
+      "host": "180.150.80.123",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
       "id": "steam-185-190-197-30-2303",
       "name": "DayZ Epoch Living World (Chernarus)",
       "host": "185.190.197.30",
@@ -566,7 +582,7 @@
     },
     {
       "id": "steam-188-168-204-128-2303",
-      "name": "Test",
+      "name": "VortepDEC",
       "host": "188.168.204.128",
       "gamePort": 2302,
       "queryPort": 2303,
@@ -602,14 +618,6 @@
       "host": "188.36.117.21",
       "gamePort": 2302,
       "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-188-40-64-51-2103",
-      "name": "(HAS)TEST",
-      "host": "188.40.64.51",
-      "gamePort": 2102,
-      "queryPort": 2103,
       "requiredMods": []
     },
     {
@@ -773,14 +781,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-207-53-201-83-2313",
-      "name": "[JFG]Epoch/Origins|TANKS|AlienRifle|COIN|TELEPORTER|MODDED(1.0.",
-      "host": "207.53.201.83",
-      "gamePort": 2312,
-      "queryPort": 2313,
-      "requiredMods": []
-    },
-    {
       "id": "steam-208-70-251-154-2303",
       "name": "DMM Takistan",
       "host": "208.70.251.154",
@@ -848,14 +848,6 @@
       "id": "steam-23-160-192-72-2303",
       "name": "Bad Grapes Gang | Overpoch Taviana",
       "host": "23.160.192.72",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-31-171-231-94-2303",
-      "name": "Fourth Winter | winter | serenflowdigital.com",
-      "host": "31.171.231.94",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1101,14 +1093,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-46-188-60-65-2303",
-      "name": "SORO 2.0 RC2 Campaign 202 | SORO_BE_200RC2.Chernarus",
-      "host": "46.188.60.65",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-46-224-165-226-2301",
       "name": "DayZ Classic - Redis Vanilla",
       "host": "46.224.165.226",
@@ -1120,6 +1104,14 @@
       "id": "steam-49-12-120-97-2303",
       "name": "Pridit\u0027s Domination Takistan | dsc.gg/pridit",
       "host": "49.12.120.97",
+      "gamePort": 2302,
+      "queryPort": 2303,
+      "requiredMods": []
+    },
+    {
+      "id": "steam-5-147-104-73-2303",
+      "name": "Ulis Server",
+      "host": "5.147.104.73",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
@@ -1325,14 +1317,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-72-218-49-201-2303",
-      "name": "KARMAFIED DayZ Epoch",
-      "host": "72.218.49.201",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-76-181-198-96-2303",
       "name": "Chernarus Survival",
       "host": "76.181.198.96",
@@ -1341,25 +1325,17 @@
       "requiredMods": []
     },
     {
-      "id": "steam-77-181-232-112-2303",
+      "id": "steam-77-189-213-49-2303",
       "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
-      "host": "77.181.232.112",
+      "host": "77.189.213.49",
       "gamePort": 2302,
       "queryPort": 2303,
       "requiredMods": []
     },
     {
-      "id": "steam-77-22-220-43-2303",
-      "name": "Epoch Testserver",
-      "host": "77.22.220.43",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-79-248-145-245-2321",
+      "id": "steam-79-238-38-15-2321",
       "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.248.145.245",
+      "host": "79.238.38.15",
       "gamePort": 2320,
       "queryPort": 2321,
       "requiredMods": []
@@ -1445,14 +1421,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-82-67-171-109-2303",
-      "name": "[FR]THE OLDMEN BACK CHERNARUS (1.0.7.1/144629)",
-      "host": "82.67.171.109",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-83-167-115-59-2303",
       "name": "[RU] Mikser Warfare | CTI | TvT | PvE | discord.ru/warfare",
       "host": "83.167.115.59",
@@ -1498,14 +1466,6 @@
       "host": "85.190.163.20",
       "gamePort": 12000,
       "queryPort": 12001,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-30-0-71-2303",
-      "name": "DayZ Solo Server",
-      "host": "86.30.0.71",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
@@ -1581,14 +1541,6 @@
       "requiredMods": []
     },
     {
-      "id": "steam-94-19-79-99-2303",
-      "name": "Military_PVE 78RUS GameServer",
-      "host": "94.19.79.99",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
       "id": "steam-94-250-209-112-2303",
       "name": "Was spielen wir?",
       "host": "94.250.209.112",
@@ -1626,102 +1578,6 @@
       "host": "99.192.2.135",
       "gamePort": 2306,
       "queryPort": 2307,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-120-239-199-55-2303",
-      "name": "Origins 1.8.3 Taviana [CN]",
-      "host": "120.239.199.55",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-173-208-152-218-2303",
-      "name": "-CDO Overpoch WIPED 6/30 1830hrs-|Semi Mil|Custom Map|VG|COINS|",
-      "host": "173.208.152.218",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-176-108-55-241-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "176.108.55.241",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-209-198-153-116-2303",
-      "name": "DayZ Epoch Napf DZMS",
-      "host": "209.198.153.116",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-5-147-104-73-2303",
-      "name": "Ulis Server",
-      "host": "5.147.104.73",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-77-120-47-15-2303",
-      "name": "MY CHERNO EPOCH 1.6.2",
-      "host": "77.120.47.15",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-77-189-84-242-2303",
-      "name": "DayZ Epoch Napf Server (1.0.7.1/144629)",
-      "host": "77.189.84.242",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-77-22-19-175-2303",
-      "name": "Lokal DayZ Epoch Taviana (1.0.7.1)",
-      "host": "77.22.19.175",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-79-205-62-118-2321",
-      "name": "Elite Warriors Tribute Server: Domination [beta test updated]",
-      "host": "79.205.62.118",
-      "gamePort": 2320,
-      "queryPort": 2321,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-80-4-202-15-2303",
-      "name": "Elite Warriors Evo Red Chernarus",
-      "host": "80.4.202.15",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-86-142-119-140-2303",
-      "name": "DayZ Epoch Chernarus Server (1.0.7.1/144629)",
-      "host": "86.142.119.140",
-      "gamePort": 2302,
-      "queryPort": 2303,
-      "requiredMods": []
-    },
-    {
-      "id": "steam-91-135-222-154-2303",
-      "name": "DayZ Epoch Napf (1.0.7.1/144629)",
-      "host": "91.135.222.154",
-      "gamePort": 2302,
-      "queryPort": 2303,
       "requiredMods": []
     },
     {
